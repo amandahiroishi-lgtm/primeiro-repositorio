@@ -1,2 +1,7 @@
 # primeiro-repositorio
-Meu primeiro contato com o GitHub na aula de hoje.
+# Olá, eu sou a Amanda 👋
+Estou aprendendo a usar o GitHub hoje!
+🚀 Minhas Metas:
+- Aprender a programar
+- Criar meus próprios projetos
+- Compartilhar meus estudos
